@@ -26,7 +26,7 @@
 
 ## Governance
 - [ ] Branch follows convention (`<lane>/<short>` or `feat|fix|chore|docs/`)
-- [ ] No secrets committed (vault per mwc-atlas/standards/secrets-registry.md)
+- [ ] No secrets committed (vault per tier-3-atlas/standards/security.md, Service Secrets)
 - [ ] No `Co-Authored-By`; no `--no-verify`
 
 ## Notes for reviewer
